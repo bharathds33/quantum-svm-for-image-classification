@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    text-align: center;
+    color: #333;
+}
+
+/* Title */
+h1 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+/* Subtitle */
+.subtitle {
+    color: #f0f0f0;
+    margin-bottom: 20px;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+}
+
+/* File input */
+input[type="file"] {
+    margin-bottom: 15px;
+}
+
+/* Button */
+button {
+    background: #4facfe;
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #007bff;
+}
+
+/* Result box */
+.result-box {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    display: none;
+}
+
+/* Result text */
+.result-box h2 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.result-box p {
+    font-size: 16px;
+}

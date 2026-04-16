@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pkl
+saved/
+dataset/
+.env
+node_modules/
